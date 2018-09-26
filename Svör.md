@@ -7,11 +7,11 @@
    d.2) OpenGL er almennt API sem er notað fyrir 2D og 3D vector graphics í alls konar forritum með alls konar tungumálum    
   
 2. 3D objectar eru búnir til úr þríhyrningum af því að þeir þurfa alltaf að vera beinir og geta ekki verið bognir, það er ekki hægt að generatea bogna 3D objecta.  
-  
-3.  
-  
-4.  
-  
-5.  
-  
-6.  
+    
+3.  b
+   
+4.  b
+   
+5.  b
+   
+6.  b
