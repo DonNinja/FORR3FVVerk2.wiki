@@ -8,7 +8,7 @@
   
 2. 3D objectar eru búnir til úr þríhyrningum af því að þeir þurfa alltaf að vera beinir og geta ekki verið bognir, það er ekki hægt að generatea bogna 3D objecta.  
     
-3.  b
+3.  Pipeline byrjar á því að setja upp vertex og fragment shader og gefur gefur síðan WebGL allt data sem shaders þurfa að 
    
 4.  b
    
